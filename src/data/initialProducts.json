@@ -1,0 +1,244 @@
+[
+  {
+    "id": "tee-min-001",
+    "title": "Minimal Jet Black Tee",
+    "price": 499,
+    "mrp": 799,
+    "rating": 4.6,
+    "stock": 24,
+    "category": "Minimal",
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "thumb": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=1400&auto=format&fit=crop",
+    "description": "240 GSM premium cotton. Breathable, anti-shrink, pre-washed.",
+    "tags": [
+      "240 GSM",
+      "Unisex",
+      "100% Cotton"
+    ]
+  },
+  {
+    "id": "tee-abs-002",
+    "title": "Abstract Wave Tee",
+    "price": 599,
+    "mrp": 999,
+    "rating": 4.7,
+    "stock": 12,
+    "category": "Abstract",
+    "colors": [
+      "White",
+      "Blue"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "thumb": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1400&auto=format&fit=crop",
+    "description": "Soft-hand feel print with eco-friendly inks.",
+    "tags": [
+      "Eco Inks",
+      "Soft Print"
+    ]
+  },
+  {
+    "id": "tee-quo-003",
+    "title": "Quote: Keep Moving",
+    "price": 449,
+    "mrp": 749,
+    "rating": 4.4,
+    "stock": 42,
+    "category": "Quotes",
+    "colors": [
+      "White"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "thumb": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1400&auto=format&fit=crop",
+    "description": "Motivational tee that pairs with anything.",
+    "tags": [
+      "Motivation",
+      "Daily Wear"
+    ]
+  },
+  {
+    "id": "tee-vin-004",
+    "title": "Vintage Sunset",
+    "price": 699,
+    "mrp": 1099,
+    "rating": 4.8,
+    "stock": 6,
+    "category": "Vintage",
+    "colors": [
+      "Orange",
+      "Black"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "thumb": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1400&auto=format&fit=crop",
+    "description": "Retro gradient print with fade-resistant dyes.",
+    "tags": [
+      "Vintage",
+      "Fade-Resist"
+    ]
+  },
+  {
+    "id": "tee-str-005",
+    "title": "Street Script Tee",
+    "price": 549,
+    "mrp": 899,
+    "rating": 4.5,
+    "stock": 15,
+    "category": "Streetwear",
+    "colors": [
+      "Black",
+      "Gray"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "thumb": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?q=80&w=1400&auto=format&fit=crop",
+    "description": "Urban fit with dropped shoulder silhouette.",
+    "tags": [
+      "Street",
+      "Oversized Fit"
+    ]
+  },
+  {
+    "id": "tee-min-006",
+    "title": "Minimal White Tee",
+    "price": 520,
+    "mrp": 820,
+    "rating": 4.3,
+    "stock": 30,
+    "category": "Minimal",
+    "colors": [
+      "White"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "thumb": "https://images.unsplash.com/photo-1520975914081-3a7a7a7a7a7a?q=80&w=1400&auto=format&fit=crop",
+    "description": "Soft and breathable cotton tee.",
+    "tags": [
+      "240 GSM",
+      "Unisex",
+      "100% Cotton"
+    ]
+  },
+  {
+    "id": "tee-abs-007",
+    "title": "Abstract Lines Tee",
+    "price": 610,
+    "mrp": 1010,
+    "rating": 4.6,
+    "stock": 20,
+    "category": "Abstract",
+    "colors": [
+      "Black",
+      "Red"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "thumb": "https://images.unsplash.com/photo-1520975914081-3a7a7a7a7a7a?q=80&w=1400&auto=format&fit=crop",
+    "description": "Bold abstract line art print.",
+    "tags": [
+      "Eco Inks",
+      "Soft Print"
+    ]
+  },
+  {
+    "id": "tee-quo-008",
+    "title": "Quote: Stay Positive",
+    "price": 460,
+    "mrp": 760,
+    "rating": 4.5,
+    "stock": 35,
+    "category": "Quotes",
+    "colors": [
+      "Gray"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "thumb": "https://images.unsplash.com/photo-1520975914081-3a7a7a7a7a7a?q=80&w=1400&auto=format&fit=crop",
+    "description": "Positive vibes only.",
+    "tags": [
+      "Motivation",
+      "Daily Wear"
+    ]
+  },
+  {
+    "id": "tee-vin-009",
+    "title": "Vintage Sunrise",
+    "price": 720,
+    "mrp": 1120,
+    "rating": 4.7,
+    "stock": 10,
+    "category": "Vintage",
+    "colors": [
+      "Yellow",
+      "Brown"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "thumb": "https://images.unsplash.com/photo-1520975914081-3a7a7a7a7a7a?q=80&w=1400&auto=format&fit=crop",
+    "description": "Sunrise gradient print with vintage feel.",
+    "tags": [
+      "Vintage",
+      "Fade-Resist"
+    ]
+  },
+  {
+    "id": "tee-str-010",
+    "title": "Street Vibes Tee",
+    "price": 560,
+    "mrp": 910,
+    "rating": 4.4,
+    "stock": 18,
+    "category": "Streetwear",
+    "colors": [
+      "Blue",
+      "Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "thumb": "https://images.unsplash.com/photo-1520975914081-3a7a7a7a7a7a?q=80&w=1400&auto=format&fit=crop",
+    "description": "Urban street style with bold graphics.",
+    "tags": [
+      "Street",
+      "Oversized Fit"
+    ]
+  }
+]
